@@ -1,60 +1,68 @@
 # UI Enhancer Community Edition for Microsoft Flight Simulator 2024
 
-UI Enhancer Community Edition is the free edition of UI Enhancer. It adds **favourite aircraft** and an **aircraft setup panel** to the aircraft picker, **one screen corner** with an in-flight panel, a **landing rate notification** after each touchdown and a tidier **in-flight toolbar**. It's designed to fit in with the simulator's own look.
+UI Enhancer Community Edition is the free edition of UI Enhancer. It adds **favourite aircraft**, an **aircraft setup panel** and **Free Flight menus** to the menus. In flight you get **one screen corner** for a tool panel, a **Ground window** with services and **automatic pushback**, a **landing rate** card after every touchdown and a tidier **toolbar**. It's designed to fit in with the simulator's own look.
 
-You choose and configure everything in the **UI Enhancer Manager** app, which also installs, updates and removes UI Enhancer.
-
-> **Status:** early release. Aircraft favourites are in daily use; the in-flight panels are newer and still being tested.
+You choose and configure everything in the **UI Enhancer Manager** app, which also installs, updates and removes UI Enhancer. Every feature is its own switch.
 
 ---
 
 ## Features
 
-### Favourite aircraft
+### Menus
 
-Heart the aircraft you fly most and get to them quickly. Every aircraft in the aircraft picker has a heart: click it to add that aircraft to your favourites, or take it off. A Favourites tab shows just your favourites, and the picker opens on it next time if that's where you left it. Your favourites are kept between sessions in your simulator profile's save.
-
-While favourite aircraft are on, the picker's Marketplace tab is hidden: the tab row only has room for so many tabs, and the Favourites tab would push Marketplace off the end. The Marketplace is still on the home screen.
-
-**Favourite aircraft menu:** a Favourite aircraft button under the aircraft on the Free Flight screen, so you can fly one of your favourites without opening the aircraft picker.
-
-### Aircraft setup panel
-
-Variant, livery and identification right in the aircraft picker. The left panel shows the aircraft's setup instead of its statistics: variant and livery dropdowns (with a livery filter, preview and favourite liveries) and identification, plus buttons for Fuel & Payload and Mass & Balance.
+- **Favourite aircraft:** every aircraft in the aircraft picker has a heart. A Favourites tab shows just your favourites, and the picker opens on it next time if that's where you left it.
+- **Aircraft setup panel:** variant, livery and identification right in the aircraft picker, instead of the aircraft's statistics. It has variant and livery drop-downs (with a livery filter, preview and favourite liveries), plus Fuel & Payload and Mass & Balance buttons.
+- **Remember identification:** each livery keeps its own tail number, and your flight number is remembered too.
+- **Favourite aircraft menu:** a button on the Free Flight aircraft card lists your favourites, so you can change aircraft without opening the picker.
+- **Livery menu:** a button on the Free Flight aircraft card lists the aircraft's liveries with their pictures, favourites first.
+- **Hide key hints:** removes the keyboard hints along the bottom of every menu screen.
+- **Update notice:** when a new UI Enhancer is out, it's listed in the simulator's notifications (the bell).
 
 ### One screen corner
 
 Place one of these in a corner of the screen. Nothing shows until you move the mouse into that corner; click the triangle that appears to open it.
 
-- **Flight progress:** a route progress banner and a menu with your flight's details, using the departure and arrival you set on the world map.
-- **Utilities:** a stack of small tools; each icon opens its tool beside the stack.
+- **Flight progress:** a route progress banner with distance to go, the next waypoint, ETA and fuel, plus a menu with your flight's details and the navlog. It follows the flight plan from your EFB.
+- **Utilities:** a stack of small tools. Each icon opens its tool beside the stack.
   - **Sim rate:** see and change the simulation rate (¼× to 16×), with a reminder badge while it isn't 1×.
-  - **Active pause:** one click turns it on or off.
-  - **Time of day:** Dawn, Morning, Noon, Sunset, Dusk and Night presets that follow the sun where you are, and back to live time.
+  - **Active pause:** one click turns it on or off. While it's on, an amber frame goes round the screen.
+  - **Time of day:** a dial to set the sim's time, and back to live time in one click.
   - **Timers:** a stopwatch and a countdown that run on the sim's clock.
-- **ATC:** the simulator's ATC in a compact panel. It shows the conversation, your replies as buttons and COM1 with a swap button. When ATC calls you, the panel pops out so you can reply.
+- **ATC:** the simulator's ATC in a small bubble. It shows the last message, your replies when ATC is waiting for one, and your clearances as chips (runway, SID, altitude, squawk, QNH, next frequency). It fades 10 seconds after you answer.
+
+**Panel size** makes UI Enhancer's in-flight panels smaller, to see more of the view.
+
+### Ground window (beta)
+
+One window for when you're on the ground. It has a place of its own on the screen and doesn't use up your corner.
+
+- **Ground services:** jetway, stairs, catering, luggage, fuel and power, wheel chocks and the quick preflight, without opening the EFB.
+- **Pushback:** pick tail left or tail right and the tug pushes you along the airport's taxiways, stopping with you lined up on the centreline. A map shows where each side ends before you choose. Manual pushback straight, left or right is there too.
+- **GSX:** with GSX running, the window leaves the services and pushback to GSX. The GSX / SIM TUG switch on the pushback takes it back.
 
 ### Notifications
 
-The bottom-right corner is kept for UI Enhancer's notifications. They pop out by that corner when something happens, then fade away; click the triangle in the corner to see this flight's notifications again. Choose which ones you want on the app's **In flight** page.
+The bottom-right corner is kept for UI Enhancer's notifications. They pop out by that corner when something happens, then fade away; click the triangle in the corner to see this flight's notifications again.
 
-- **Landing rate:** after each touchdown, your landing rate with a rating (butter to very hard), the G-load, speeds, wind, slip and any bounces.
+- **Landing rate:** after each touchdown, your landing rate with a rating (butter to very hard), the G-load, speeds, wind, slip and any bounces, and a line on what to try next time.
+- **Hide the GPU memory warning:** stops the simulator's video memory pop-up. Other simulator notifications aren't affected.
 
-### Diamond toolbar tab
+### Toolbar
 
-The in-flight toolbar stays out of the way until you want it. Instead of popping up whenever the mouse goes near the top of the screen, it opens from a small diamond that fades in at the top centre; click it to open the toolbar, and click it again (or move off the toolbar) to close it. The toolbar buttons are shown as separate tiles.
-
-Turn on **Hide toolbar tooltips** in the same panel to stop the name labels popping up under the toolbar buttons. It works with or without the diamond tab.
+- **How it opens:** the simulator's own tab, a small diamond at the top centre, or no tab at all.
+- **Transparency:** see the view through the toolbar's strip and buttons. The icons stay solid.
+- **Hide toolbar tooltips:** stops the name labels popping up under the toolbar buttons.
 
 ### UI Enhancer Pro
 
-UI Enhancer Pro has everything in Community Edition, plus:
+[UI Enhancer Pro](https://fsuienhancer.com/pro.html) has everything in Community Edition, plus:
 
-- **All three screen corners**, with **SimBrief** plans in Flight progress (navlog, fuel & payload, weather and the full OFP) and **BeyondATC** in the ATC panel.
-- **More aircraft picker features:** list layouts, the sort menu and a steadier list.
-- **Free Flight screen:** better airport picking (recent routes, favourite airports and grouped start positions).
-- **Start-up and banner options.**
-- **Scratchpad** in Utilities: ATIS, QNH, squawk, a frequency and notes, kept until you clear them.
+- **Every screen corner and edge**, with **SimBrief** plans in Flight progress (navlog, fuel & payload, weather and the full OFP) and **BeyondATC** in the ATC bubble.
+- **Taxi guidance** from the stand to the runway: the next turn on screen, a see-through map and a hold-short warning.
+- **Traffic:** an airport map, a radar, arrivals and departures boards and a card for every aircraft around you.
+- **More Utilities:** checklists, Airports, Scratchpad and a low fuel warning.
+- **Landing report:** where on the runway you touched down, and how the approach went.
+- **More menu features:** list layouts, the sort menu, airport picking, set up from SimBrief and an Activities grid.
 
 In the app, Pro features are marked **PRO**.
 
@@ -106,10 +114,10 @@ If any settings changed since the last backup, **Home** and the **Installation**
 
 ## How it works
 
-UI Enhancer installs as a Community folder add-on (`ui-enhancer`). It carries its own copies of three of the simulator's menu components, each of which starts UI Enhancer's scripts. **The simulator's own files aren't changed.** The only exception is the simulator's settings file, and only when you click **Restore previous settings** (see [Simulator settings backups](#simulator-settings-backups)).
+UI Enhancer installs as a Community folder add-on (`ui-enhancer`). It carries its own copies of a few of the simulator's menu components, which start UI Enhancer's scripts, and a small module package (`ui-enhancer-module`). **The simulator's own files aren't changed.** The only exception is the simulator's settings file, and only when you click **Undo** or **Restore** to put back a settings backup (see [Simulator settings backups](#simulator-settings-backups)).
 
-- **Your data:** favourites live in your simulator profile's own save, so they follow your profile.
-- **Privacy:** everything runs on your PC. The app checks this page for new releases; nothing else is sent anywhere.
+- **Your data:** favourites and settings are saved by UI Enhancer itself, in the simulator's own storage for add-ons, and kept when you update.
+- **Privacy:** everything runs on your PC. The app checks this page for new releases, and the update notice reads the newest version number from fsuienhancer.com; nothing else is sent anywhere.
 
 ## Troubleshooting
 
